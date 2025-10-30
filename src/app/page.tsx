@@ -4,9 +4,9 @@ const HomePage = (): React.ReactNode => {
   return (
     <Page>
       <h1>Page</h1>
-      <h2>Заголовок 2</h2>
-      <h3>Заголовок 3</h3>
-      <h4>Заголовок 4</h4>
+      <h2>ВКИ</h2>
+      <h3>Web-Сайт</h3>
+      <h4>Зачем?</h4>
     </Page>
   );
 };
